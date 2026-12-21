@@ -14,11 +14,15 @@ Windowsのあの縦フェーダーを、Macのメニューバーに。
 
 macOS 14.2以降と、Appleの開発ツール（Command Line Tools）が必要です。なければ、スクリプトがインストール画面を開きます。
 
-このリポジトリをダウンロードし、フォルダの中で次を実行します。
+ターミナルに次を貼り付けます。
 
 ```
+git clone https://github.com/kanade-shiratani/Otomado.git
+cd Otomado
 bash build.sh
 ```
+
+gitを使わない場合は、ページ上部の緑の「Code」ボタンから「Download ZIP」を選んで展開し、そのフォルダの中で`bash build.sh`を実行してください。
 
 手元でビルドして`~/Applications`に入れ、起動します。「システムオーディオの録音」を許可したら、メニューバーのつまみ型アイコンをクリックしてください。
 
